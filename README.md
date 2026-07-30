@@ -32,12 +32,3 @@ Jarvis is a Python-based AI voice assistant that can perform everyday tasks thro
 ## Note
 
 API keys are not included in this repository. Create your own API keys and store them securely before running the project.
-
-## Future Improvements
-
-- Desktop application (GUI)
-- Better conversation memory
-- Weather and calendar integration
-- Smart home automation
-- More voice commands
-
